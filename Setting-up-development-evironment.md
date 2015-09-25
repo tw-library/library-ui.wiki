@@ -1,1 +1,1 @@
-This will be our development environment.
+This will be our development environment setup.

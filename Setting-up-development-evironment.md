@@ -2,6 +2,7 @@
 
 - [node](https://nodejs.org/docs/v0.12.7/) v.0.12.7
 - Okta preview account
+- Kamu Apps (Local and Staging) added to your Okta preview account, by requesting one of the team members
 - Okta certificate hash, by requesting one of the team members the hash.
 - An instance of the Kamu API running, please refer to the [wiki](https://github.com/tw-library/library-api/wiki) on how to get this done.
 

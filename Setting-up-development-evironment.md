@@ -10,6 +10,7 @@
 - download the source code @ https://github.com/tw-library/library-ui
 - run `npm install`
 - set up environment variable: OKTA_CERT with the Okta certificate hash. `exports OKTA_CERT=<hash>`
+- run `npm run build:env` to setup some configuration information
 - run `npm start` and the application should be available at [localhost:9000](http://localhost:9000)
 
 # NPM Tasks
